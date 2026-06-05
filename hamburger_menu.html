@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <style>
+                            /* Navbar container */
+                    .navbar {
+                    background: white;
+                    padding: 1rem;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    position: relative;
+                    }
+
+                    /* Hide checkbox */
+                    #menu-toggle {
+                    display: none;
+                    }
+
+                    /* Hamburger icon */
+                    .hamburger {
+                    cursor: pointer;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                    z-index: 10;
+                    }
+
+                    .hamburger span {
+                    display: block;
+                    width: 25px;
+                    height: 3px;
+                    background: black; /* visible on white background */
+                    border-radius: 2px;
+                    transition: 0.3s ease;
+                    }
+
+                    /* Nav links hidden by default */
+                    .nav-links {
+                    position: absolute;
+                    top: 100%;
+                    left: 0;
+                    width: 100%;
+                    background: white;
+                    list-style: none;
+                    max-height: 0;
+                    overflow: hidden;
+                    transition: max-height 0.4s ease-in-out;
+                    display: flex;
+                    flex-direction: column;
+                    }
+
+                    .nav-links li a {
+                    display: block;
+                    padding: 1rem;
+                    color: black;
+                    text-decoration: none;
+                    text-align: center;
+                    border-bottom: 1px solid #ddd;
+                    }
+
+                    /* Show menu when checked */
+                    #menu-toggle:checked ~ .nav-links {
+                    max-height: 500px;
+                    }
+
+                    /* Animate hamburger into X */
+                    #menu-toggle:checked ~ .hamburger span:nth-child(1) {
+                    transform: translateY(8px) rotate(45deg);
+                    }
+                    #menu-toggle:checked ~ .hamburger span:nth-child(2) {
+                    opacity: 0;
+                    }
+                    #menu-toggle:checked ~ .hamburger span:nth-child(3) {
+                    transform: translateY(-8px) rotate(-45deg);
+                    }
+    
+
+                    .navbars{
+                        background-color: black;
+                        padding:20px;
+                        display: flex;
+                        color:white;
+                        justify-content: space-between;
+                        align-items: center;
+                        position:relative;
+                    }
+
+                    .logos{
+                        font-size:25px;
+                    }
+                    #menu-toggles{
+                        display: none;
+                    }
+                    .hamburgers{
+                        cursor:pointer;
+                        display: flex;
+                        flex-direction:column;
+                        gap:5px;
+                        z-index:10;
+
+                    }
+                    .hamburgers span{
+                        display: block;
+                        width: 25px;
+                        height: 3px;
+                        background-color: white;
+                        border-radius: 2px;
+                        transition:0.3s ease;
+
+                    }
+                   
+                    .nav-link{
+                        position:absolute;
+                        top:100%;
+                        left:0;
+                        width:100%;
+                        background-color: black;
+                        list-style: none;
+                        max-height: 0;
+                        overflow:hidden;
+                        transition: max-height 0.4s ease-in-out;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                    .nav-link li a{
+                        display: block;
+                        padding:20px;
+                        color:white;
+                        text-decoration:none;
+                        text-align:center;
+                        border-bottom:1px solid greenyellow;
+
+                    }
+                    #menu-toggles:checked ~ .nav-link{
+                        max-height:500px;
+                    }
+                    #menu-toggles:checked ~ .hamburgers span:nth-child(1){
+                        transform:translateY(8px) rotate(45deg);
+                    }
+                    #menu-toggles:checked ~ .hamburgers span:nth-child(2){
+                        opacity: 0;
+                    }
+                    #menu-toggles:checked ~ .hamburgers span:nth-child(3){
+                        transform:translateY(-8px) rotate(-45deg);
+                    }
+
+
+  
+
+                    .pentagon {
+                        width: 200px;
+                        height: 200px;
+                        background: teal;
+                        clip-path: polygon(
+                            50% 0%,   /* top point */
+                            100% 38%, /* upper right */
+                            82% 100%, /* lower right */
+                            18% 100%, /* lower left */
+                            0% 38%    /* upper left */
+                        );
+                        }
+  
+                        .parallelogram {
+                            width: 200px;
+                            height: 120px;
+                            background: orange;
+                            transform: skew(20deg ,10deg) ;
+                            }
+              
+                            .rectangle {
+                                    width: 200px;
+                                    height: 120px;
+                                    background: steelblue;
+                                    clip-path: polygon(
+                                        0% 0%,    /* top-left */
+                                        100% 0%,  /* top-right */
+                                        80% 100%,/* bottom-right */
+                                        0% 100%   /* bottom-left */
+                                    );
+                                    }
+
+
+
+
+
+    </style>
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo">LOGO</div>
+
+    <!-- Hidden Checkbox -->
+    <input type="checkbox" id="menu-toggle">
+
+    <!-- Hamburger Icon -->
+    <label for="menu-toggle" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+
+  <nav class="navbars">
+    <div class="logos">Logos</div>
+    <input type="checkbox" id="menu-toggles">
+    <label for="menu-toggles" class="hamburgers">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+    
+    <ul class="nav-link">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+
+    </ul>
+  </nav>
+
+  <div class="pentagon"></div>
+  <div class="parallelogram"></div>
+  <div class="rectangle"></div>
+
+
+    
+</body>
+</html>
